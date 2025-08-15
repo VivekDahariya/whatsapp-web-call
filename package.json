@@ -1,0 +1,14 @@
+{
+  "name": "whatsapp-web-call",
+  "version": "1.0.0",
+  "description": "Automates WhatsApp Web calls using Puppeteer.",
+  "main": "src/index.js",
+  "scripts": {
+    "start": "node src/index.js"
+  },
+  "author": "Vivek Dahariya",
+  "license": "MIT",
+  "dependencies": {
+    "puppeteer": "^23.3.0"
+  }
+}
